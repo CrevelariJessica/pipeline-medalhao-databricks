@@ -2,6 +2,8 @@
 
 ![Dashboard Visão Geral](dashboard_.png)
 
+**[Acessar Dashboard no Databricks](https://dbc-a2f0bc87-0e45.cloud.databricks.com/dashboardsv3/01f20166175310df8f3190199f321507/published?o=7474654492166548)**
+
 Projeto de portfólio desenvolvido no **Databricks** aplicando a **Arquitetura Medalhão (Bronze, Prata e Ouro)**, **PySpark**, **Delta Lake** e **Spark SQL**.
 
 O objetivo foi traduzir a lógica analítica de um sistema corporativo legado (originalmente estruturado em Excel VBA + Access) para uma arquitetura moderna, escalável e governada de dados — utilizando **dados 100% sintéticos**.
